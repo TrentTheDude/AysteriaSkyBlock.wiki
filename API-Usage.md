@@ -38,11 +38,32 @@ public class Main extends JavaPlugin {
 
 ## API Classes
 
-![](https://gyazo.com/2d69a420e129ae81d5745a3afac14e1a)
+![](https://i.gyazo.com/2d69a420e129ae81d5745a3afac14e1a.png)
 
 
-## Island Utils
+## SkyBlockAPI.java
 
 ```java
-SkyBlockAPI.getIslandUtils()
+public class SkyBlockAPI {
+
+    private SkyBlock getSkyBlock() {
+        return SkyBlock.getInstance();
+    }
+
+    public IslandUtils getIslandUtils(){
+        return getSkyBlock().getIslandUtils();
+    }
+
+    public WorldGenerator getWorldGenerator(){
+        return getSkyBlock().getWorldGenerator();
+    }
+
+    public Utils getUtils(){
+        return getSkyBlock().getUtils();
+    }
+
+    public FileManager getFileManager(){
+        return getSkyBlock().getFileManager();
+    }
+}
 ```
